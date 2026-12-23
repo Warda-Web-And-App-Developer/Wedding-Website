@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RSVP — Amelia &amp; Noah</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card-page">
+    <div style="width:min(640px,100%)">
+      <div class="section-head" style="margin-bottom:30px">
+        <p class="eyebrow">Amelia &amp; Noah · June 12, 2027</p>
+        <h2>Will you join us?</h2>
+        <p style="color:var(--muted);margin-top:10px">Kindly reply by May 1, 2027</p>
+      </div>
+
+      <div class="rsvp-box">
+        <form>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+          <fieldset class="field">
+            <legend>Will you attend?</legend>
+            <div class="choice">
+              <label><input type="radio" name="attending" value="yes" required><span>Joyfully accepts</span></label>
+              <label><input type="radio" name="attending" value="no"><span>Regretfully declines</span></label>
+            </div>
+          </fieldset>
+          <div class="two-col">
+            <div class="field">
+              <label for="guests">Number of guests</label>
+              <input type="number" id="guests" name="guests" min="1" max="6" value="1">
+            </div>
+            <div class="field">
+              <label for="meal">Meal choice</label>
+              <select id="meal" name="meal">
+                <option>Chicken</option>
+                <option>Beef</option>
+                <option>Vegetarian</option>
+                <option>Vegan</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Message or dietary needs</label>
+            <textarea id="message" name="message" placeholder="Anything we should know?"></textarea>
+          </div>
+          <button type="submit" class="btn">Send RSVP</button>
+          <p class="form-note">We'll confirm by email.</p>
+        </form>
+        <div class="thanks">
+          <h3>Thank you!</h3>
+          <p>Your RSVP has been sent.</p>
+        </div>
+      </div>
+      <a href="index.html" class="back-link">← Back to wedding website</a>
+    </div>
+  </main>
+  <div data-theme-switch></div>
+  <script src="script.js"></script>
+</body>
+</html>
